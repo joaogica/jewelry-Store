@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your cart</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="logo">Your logo here</div>
+    <nav>
+      <a href="index.html">Continue shopping</a>
+    </nav>
+  </header>
+
+ <main class="section">
+  <h2>Your cart</h2>
+  <div id="cart-items"></div>
+
+  <div class="summary">
+    <p>Items: <span id="items-count">0</span></p>
+    <p class="cart-total">Total: <strong id="total">$ 0</strong></p>
+    <button class="button" id="payment">Go to payment</button>
+  </div>
+
+<dialog id="account-modal" class="small">
+  <button class="close" id="close-account">&times;</button>
+  <h2>Create your account</h2>
+  <p>Enter your email to continue to payment.</p>
+  <input type="email" id="email" placeholder="yourname@gmail.com" required>
+  <button class="button" id="save-account">Continue</button>
+</dialog>
+
+
+<dialog id="payment-modal">
+  <button class="close" id="close-payment">&times;</button>
+  <h2>Payment</h2>
+  <p>Total: <strong id="payment-total"></strong></p>
+
+  <div class="methods">
+    <label><input type="radio" name="method" value="credit card" checked> Credit card</label>
+    <label><input type="radio" name="method" value="debit card"> Debit card</label>
+    <label><input type="radio" name="method" value="Pix"> Pix</label>
+  </div>
+
+  <button class="button" id="pay">Pay now</button>
+</dialog>
+
+<dialog id="success-modal" class="small">
+  <div class="check">&#10003;</div>
+  <h2>Payment confirmed</h2>
+  <p id="success-text"></p>
+  <a class="button" href="index.html">Back to shop</a>
+  <button class="button" id="rate">Rate your purchase</button>
+</dialog>
+
+<dialog id="rating-modal" class="small">
+  <button class="close" id="close-rating">&times;</button>
+
+  <div id="rating-form">
+    <h2>Rate your purchase</h2>
+    <div class="rating" id="rating">
+      <button>&#9733;</button>
+      <button>&#9733;</button>
+      <button>&#9733;</button>
+      <button>&#9733;</button>
+      <button>&#9733;</button>
+    </div>
+    <textarea id="rating-text" placeholder="Tell us what you think (optional)"></textarea>
+    <p id="rating-hint"></p>
+    <button class="button" id="send-rating">Send review</button>
+  </div>
+
+  <div id="rating-thanks" hidden>
+    <div class="check">&#10003;</div>
+    <h2>Thank you!</h2>
+    <p>Your review was sent.</p>
+    <a class="button" href="index.html">Back to shop</a>
+  </div>
+</dialog>
+
+</main>
+
+  <script src="js/cart.js"></script>
+
+</body>
+</html>

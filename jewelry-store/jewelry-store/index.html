@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jewelry Store</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="logo">Your logo here</div>
+    <nav>
+      <a href="#products">Shop</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a href="cart.html" class="cart-link">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="9" cy="21" r="1"/>
+    <circle cx="20" cy="21" r="1"/>
+    <path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/>
+  </svg>
+  Cart <span id="cart-count">0</span>
+</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Jewelry made to be noticed</h1>
+      <p>Rings, necklaces and earrings for every day and every special moment.</p>
+      <a class="button" href="#products">Shop now</a>
+    </section>
+
+
+    <div class="carousel">
+  <div class="slides">
+    <div class="slide">?</div>
+    <div class="slide">?</div>
+    <div class="slide">?</div>
+  </div>
+  <button class="prev">&#10094;</button>
+  <button class="next">&#10095;</button>
+</div>
+
+
+    <section id="products" class="section">
+      <h2>Our products</h2>
+      <div class="grid">
+
+        <article class="card">
+          <div class="card-image">?</div>
+          <h3>Product name ?</h3>
+          <p class="price">$ ?</p>
+          <button class="button open-modal" data-id="0">View product</button>
+        </article>
+
+        <article class="card">
+          <div class="card-image">?</div>
+          <h3>Product name ?</h3>
+          <p class="price">$ ?</p>
+          <button class="button open-modal" data-id="1">View product</button>
+        </article>
+
+        <article class="card">
+          <div class="card-image">?</div>
+          <h3>Product name ?</h3>
+          <p class="price">$ ?</p>
+          <button class="button open-modal" data-id="2">View product</button>
+        </article>
+
+        <article class="card">
+          <div class="card-image">?</div>
+          <h3>Product name ?</h3>
+          <p class="price">$ ?</p>
+          <button class="button open-modal" data-id="3">View product</button>
+        </article>
+
+        <article class="card">
+          <div class="card-image">?</div>
+          <h3>Product name ?</h3>
+          <p class="price">$ ?</p>
+          <button class="button open-modal" data-id="4">View product</button>
+        </article>
+
+        <article class="card">
+          <div class="card-image">?</div>
+          <h3>Product name ?</h3>
+          <p class="price">$ ?</p>
+          <button class="button open-modal" data-id="5">View product</button>
+        </article>
+
+        <article class="card">
+          <div class="card-image">?</div>
+          <h3>Product name ?</h3>
+          <p class="price">$ ?</p>
+          <button class="button open-modal" data-id="6">View product</button>
+        </article>
+
+        <article class="card">
+          <div class="card-image">?</div>
+          <h3>Product name ?</h3>
+          <p class="price">$ ?</p>
+          <button class="button open-modal" data-id="7">View product</button>
+        </article>
+
+        <article class="card">
+          <div class="card-image">?</div>
+          <h3>Product name ?</h3>
+          <p class="price">$ ?</p>
+          <button class="button open-modal" data-id="8">View product</button>
+        </article>
+
+        <article class="card">
+          <div class="card-image">?</div>
+          <h3>Product name ?</h3>
+          <p class="price">$ ?</p>
+          <button class="button open-modal" data-id="9">View product</button>
+        </article>
+
+        <article class="card">
+          <div class="card-image">?</div>
+          <h3>Product name ?</h3>
+          <p class="price">$ ?</p>
+          <button class="button open-modal" data-id="10">View product</button>
+        </article>
+
+        <article class="card">
+          <div class="card-image">?</div>
+          <h3>Product name ?</h3>
+          <p class="price">$ ?</p>
+          <button class="button open-modal" data-id="11">View product</button>
+        </article>
+
+      </div>
+    </section>
+
+
+    <dialog id="product-modal">
+  <button class="close" id="close-modal">&times;</button>
+
+  <div class="card-image">?</div>
+    <h2 id="modal-name">Product name</h2>
+    <p class="price" id="modal-price"></p>
+  <p>A short description of the product goes here. Mention the material, the size and how to take care of it.</p>
+
+  <div class="quantity">
+    <button id="minus">-</button>
+    <span id="quantity">1</span>
+    <button id="plus">+</button>
+  </div>
+
+  <button class="button" id="add-to-cart">Add to cart</button>
+  <a class="button" id="checkout" href="cart.html" hidden>Go to cart</a>
+
+  <h3>Reviews</h3>
+  <div class="review">
+    <strong>Anna</strong> <span class="stars">★★★★★</span>
+    <p>Beautiful and well made. It arrived fast!</p>
+  </div>
+  <div class="review">
+    <strong>Michael</strong> <span class="stars">★★★★☆</span>
+    <p>A great gift. The box was lovely too.</p>
+  </div>
+  <div class="review">
+    <strong>Sofia</strong> <span class="stars">★★★★★</span>
+    <p>I wear it every day and it still looks new.</p>
+  </div>
+
+
+
+</dialog>
+
+
+
+    <section id="about" class="section">
+      <h2>About us</h2>
+      <p>Tell your customers who you are, where your jewelry comes from and why it is special.</p>
+    </section>
+  </main>
+
+  <footer id="contact" class="footer">
+    <p>Contact: email@example.com</p>
+    <p>&copy; 2026 Your store name here</p>
+  </footer>
+
+
+
+
+  <script src="js/script.js"></script>
+</body>
+</html>
